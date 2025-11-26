@@ -1,4 +1,4 @@
-name: AIAP Assessment 22
+name:  proj 11
 on: [push, workflow_dispatch]
 
 jobs:
@@ -13,7 +13,7 @@ jobs:
           pip install -r requirements.txt
       - name: Run executable bash script
         run: bash ./run.sh
-      - name: Assessment 22 Reminder
+      - name: proj 11 Reminder
         run: |
-          echo "Reminder to add AISG-AIAP as a collaborator in your repository"
-          echo "Once your submission is complete, fill up the form provided in the Assessment 22 document"
+          echo "Reminder to a collaborator in your repository"
+          echo "Once your submission is complete, fill up the form"
